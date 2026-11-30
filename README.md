@@ -79,6 +79,7 @@ Contains topicwise list of solved problems.
 | [1254-number-of-closed-islands](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
@@ -126,6 +127,7 @@ Contains topicwise list of solved problems.
 | [0160-intersection-of-two-linked-lists](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0202-happy-number/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
+| [1357-apply-discount-every-n-orders](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2352-equal-row-and-column-pairs/) | Medium |
@@ -395,6 +397,7 @@ Contains topicwise list of solved problems.
 | [0232-implement-queue-using-stacks](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0933-number-of-recent-calls](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
