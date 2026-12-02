@@ -1,41 +1,27 @@
-class Solution {
-    public String longestPalindrome(String s) {
-
-        String ans = "";
-
-        for (int i = 0; i < s.length(); i++) {
-
-            for (int j = i; j < s.length(); j++) {
-
-                String sub = s.substring(i, j + 1);
-
-                if (isPalindrome(sub)) {
-
-                    if (sub.length() > ans.length()) {
-                        ans = sub;
-                    }
-                }
-            }
+public class Solution {
+    private int ispalindrome(String s, int left, int right){
+        while (left >= 0 && right < s.length() && s.charAt(left) == s.charAt(right)){
+            left--;
+            right++;
         }
-
-        return ans;
+        return right - left - 1;
     }
+    public String longestPalindrome(String s) {
+        if (s == null || s.length() < 1) return "";
 
-    public boolean isPalindrome(String s) {
+        int start = 0, end = 0;
+        for(int i = 0; i < s.length(); i++){
+            //odd length 
+            int len1 = ispalindrome(s, i, i);       
+            //even length
+            int len2 = ispalindrome(s, i, i + 1);   
+            int len = Math.max(len1, len2);
 
-        int left = 0;
-        int right = s.length() - 1;
-
-        while (left < right) {
-
-            if (s.charAt(left) != s.charAt(right)) {
-                return false;
+            if(len > end - start){
+                start = i - (len - 1) / 2;
+                end = i + len / 2;
             }
-
-            left++;
-            right--;
         }
-
-        return true;
+        return s.substring(start, end + 1);
     }
 }
