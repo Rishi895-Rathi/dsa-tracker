@@ -30,6 +30,7 @@ Contains topicwise list of solved problems.
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -48,6 +49,7 @@ Contains topicwise list of solved problems.
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -376,6 +378,7 @@ Contains topicwise list of solved problems.
 | [2352-equal-row-and-column-pairs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3360-stone-removal-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
