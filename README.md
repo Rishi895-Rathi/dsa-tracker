@@ -96,6 +96,7 @@ Contains topicwise list of solved problems.
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2256-minimum-average-difference/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -155,6 +156,7 @@ Contains topicwise list of solved problems.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
