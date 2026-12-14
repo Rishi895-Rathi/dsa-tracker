@@ -561,4 +561,8 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Shell
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0195-tenth-line](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0195-tenth-line/) | Easy |
 <!---LeetCode Topics End-->
