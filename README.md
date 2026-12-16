@@ -602,4 +602,8 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0292-nim-game/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0197-rising-temperature](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0197-rising-temperature/) | Easy |
 <!---LeetCode Topics End-->
