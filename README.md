@@ -128,6 +128,7 @@ Contains topicwise list of solved problems.
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -350,6 +351,7 @@ Contains topicwise list of solved problems.
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3693-climbing-stairs-ii/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Union-Find
