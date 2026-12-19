@@ -23,6 +23,7 @@ Contains topicwise list of solved problems.
 | [1844-replace-all-digits-with-characters](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -97,6 +98,7 @@ Contains topicwise list of solved problems.
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -488,6 +490,7 @@ Contains topicwise list of solved problems.
 | [0160-intersection-of-two-linked-lists](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0202-happy-number/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Binary Lifting
