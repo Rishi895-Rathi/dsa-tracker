@@ -26,6 +26,7 @@ Contains topicwise list of solved problems.
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -104,6 +105,7 @@ Contains topicwise list of solved problems.
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2256-minimum-average-difference/) | Medium |
@@ -588,6 +590,7 @@ Contains topicwise list of solved problems.
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Shell
 | Problem Name | Difficulty |
