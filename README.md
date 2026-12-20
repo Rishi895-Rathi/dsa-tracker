@@ -72,6 +72,7 @@ Contains topicwise list of solved problems.
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -272,6 +273,7 @@ Contains topicwise list of solved problems.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
