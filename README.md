@@ -26,6 +26,7 @@ Contains topicwise list of solved problems.
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -365,6 +366,7 @@ Contains topicwise list of solved problems.
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
