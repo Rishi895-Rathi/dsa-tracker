@@ -20,6 +20,7 @@ Contains topicwise list of solved problems.
 | [1202-smallest-string-with-swaps](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
@@ -101,6 +102,7 @@ Contains topicwise list of solved problems.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1882-process-tasks-using-servers/) | Medium |
