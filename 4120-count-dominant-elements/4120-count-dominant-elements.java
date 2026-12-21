@@ -31,8 +31,7 @@ class Solution {
             else if(i == nums.length - 1){
                 if(nums[i] >= nums[i - 1]) count++;             
             }else{
-                double avg = (nums[i + 1] + nums[i - 1]) / 2.0;
-                if(nums[i] >= avg) count++;
+                if(2 * nums[i] >= nums[i + 1] + nums[i - 1]) count++;
             }
         }
         return count;
