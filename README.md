@@ -267,6 +267,7 @@ Contains topicwise list of solved problems.
 | [0202-happy-number](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0258-add-digits/) | Easy |
 | [0292-nim-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1201-ugly-number-iii/) | Medium |
@@ -621,6 +622,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
