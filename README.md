@@ -147,6 +147,7 @@ Contains topicwise list of solved problems.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -180,6 +181,7 @@ Contains topicwise list of solved problems.
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -208,6 +210,7 @@ Contains topicwise list of solved problems.
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Binary Search
@@ -439,6 +442,7 @@ Contains topicwise list of solved problems.
 | [2390-removing-stars-from-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3360-stone-removal-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
