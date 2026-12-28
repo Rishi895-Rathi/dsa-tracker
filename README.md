@@ -156,6 +156,7 @@ Contains topicwise list of solved problems.
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -193,6 +194,7 @@ Contains topicwise list of solved problems.
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
