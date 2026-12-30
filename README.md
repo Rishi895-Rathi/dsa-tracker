@@ -26,6 +26,7 @@ Contains topicwise list of solved problems.
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
@@ -113,6 +114,7 @@ Contains topicwise list of solved problems.
 | [1882-process-tasks-using-servers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -171,6 +173,7 @@ Contains topicwise list of solved problems.
 | [1202-smallest-string-with-swaps](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -545,6 +548,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
