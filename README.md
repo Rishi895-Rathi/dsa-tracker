@@ -14,6 +14,7 @@ Contains topicwise list of solved problems.
 | [0301-remove-invalid-parentheses](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0389-find-the-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0389-find-the-difference/) | Easy |
 | [0394-decode-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0394-decode-string/) | Medium |
+| [0520-detect-capital](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0520-detect-capital/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0649-dota2-senate](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0649-dota2-senate/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
