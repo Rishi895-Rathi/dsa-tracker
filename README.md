@@ -12,6 +12,7 @@ Contains topicwise list of solved problems.
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0168-excel-sheet-column-title](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0389-find-the-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0389-find-the-difference/) | Easy |
 | [0394-decode-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0394-decode-string/) | Medium |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0649-dota2-senate](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0649-dota2-senate/) | Medium |
@@ -168,6 +169,7 @@ Contains topicwise list of solved problems.
 | [0128-longest-consecutive-sequence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0202-happy-number/) | Easy |
+| [0389-find-the-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0389-find-the-difference/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0496-next-greater-element-i/) | Easy |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -203,6 +205,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0047-permutations-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0047-permutations-ii/) | Medium |
+| [0389-find-the-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0389-find-the-difference/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -250,6 +253,7 @@ Contains topicwise list of solved problems.
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0389-find-the-difference](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0389-find-the-difference/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
