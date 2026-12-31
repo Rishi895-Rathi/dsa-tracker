@@ -273,6 +273,7 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 | [0206-reverse-linked-list](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0206-reverse-linked-list/) | Easy |
+| [0390-elimination-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0390-elimination-game/) | Medium |
 | [0394-decode-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0394-decode-string/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -284,6 +285,7 @@ Contains topicwise list of solved problems.
 | [0258-add-digits](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0258-add-digits/) | Easy |
 | [0292-nim-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0319-bulb-switcher/) | Medium |
+| [0390-elimination-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0390-elimination-game/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0672-bulb-switcher-ii/) | Medium |
