@@ -94,6 +94,7 @@ Contains topicwise list of solved problems.
 | [0128-longest-consecutive-sequence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0396-rotate-function](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0495-teemo-attacking](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0495-teemo-attacking/) | Easy |
@@ -286,6 +287,7 @@ Contains topicwise list of solved problems.
 | [0292-nim-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0319-bulb-switcher/) | Medium |
 | [0390-elimination-game](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0390-elimination-game/) | Medium |
+| [0396-rotate-function](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0672-bulb-switcher-ii/) | Medium |
@@ -388,6 +390,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0396-rotate-function](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0396-rotate-function/) | Medium |
 | [0926-flip-string-to-monotone-increasing](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0926-flip-string-to-monotone-increasing/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
