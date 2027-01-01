@@ -157,6 +157,7 @@ Contains topicwise list of solved problems.
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3842-toggle-light-bulbs](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3861-minimum-capacity-box](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3861-minimum-capacity-box/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3886-sum-of-sortable-integers/) | Hard |
