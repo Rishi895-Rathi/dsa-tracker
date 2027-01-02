@@ -106,6 +106,7 @@ Contains topicwise list of solved problems.
 | [0735-asteroid-collision](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0735-asteroid-collision/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -180,6 +181,7 @@ Contains topicwise list of solved problems.
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0599-minimum-index-sum-of-two-lists/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
@@ -203,6 +205,7 @@ Contains topicwise list of solved problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
@@ -301,6 +304,7 @@ Contains topicwise list of solved problems.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1201-ugly-number-iii/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
@@ -480,6 +484,7 @@ Contains topicwise list of solved problems.
 | ------- | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0930-binary-subarrays-with-sum](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
