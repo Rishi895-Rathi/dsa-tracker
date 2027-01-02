@@ -24,6 +24,7 @@ Contains topicwise list of solved problems.
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1859-sorting-the-sentence/) | Easy |
 | [1871-jump-game-vii](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1871-jump-game-vii/) | Medium |
@@ -181,6 +182,7 @@ Contains topicwise list of solved problems.
 | [1202-smallest-string-with-swaps](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1674-minimum-moves-to-make-array-complementary/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/Rishi895-Rathi/dsa-tracker/tree/main/2262-total-appeal-of-a-string/) | Hard |
